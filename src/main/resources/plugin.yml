@@ -1,0 +1,5 @@
+name: HotbarSelector
+version: 1.0.0
+main: studio.mars.hotbarselector.HotbarSelectorPlugin
+api-version: '1.21'
+description: Selects the middle hotbar slot when a player joins.
